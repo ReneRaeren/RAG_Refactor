@@ -1,0 +1,9 @@
+export_formats:
+  - json
+  - doctags
+  - markdown
+include_coordinates: true
+ocr:
+  strategy: auto
+table:
+  model: tableformer

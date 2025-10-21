@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+*.egg-link
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Data (regenerable - exclude all except sample papers)
+data/docling_out/*/
+!data/docling_out/README.md
+!data/docling_out/Wandelt_2025/
+!data/docling_out/1-s2.0-S2213343717304542-main/
+!data/docling_out/Amhamed_2024_SAFE_Simulations/
+data/docling_out_all/
+data/pdf_raw/*.pdf
+
+# Preprocessing outputs (regenerable)
+derived_docs/*.json
+!derived_docs/Wandelt_2025.json
+!derived_docs/1-s2.0-S2213343717304542-main.json
+!derived_docs/Amhamed_2024_SAFE_Simulations.json
+scored_docs/*.json
+!scored_docs/Wandelt_2025.json
+!scored_docs/1-s2.0-S2213343717304542-main.json
+!scored_docs/Amhamed_2024_SAFE_Simulations.json
+adaptive_chunks/*.json
+!adaptive_chunks/Wandelt_2025.json
+!adaptive_chunks/1-s2.0-S2213343717304542-main.json
+!adaptive_chunks/Amhamed_2024_SAFE_Simulations.json
+
+# Vector stores (large binaries - regenerable)
+lightRAG_store/vector_store/*.npy
+lightRAG_store/vector_store/tfidf_matrix.joblib
+lightRAG_store/vector_store/embeddings.npy
+lightRAG_store/vector_store/embedding_norms.npy
+lightRAG_store/vector_store_backup*/
+lightRAG_store/vector_store_partial*/
+lightRAG_store/vector_store_full/
+lightRAG_store/ingest_batches/
+lightRAG_store/src/
+
+# LightRAG source (use git submodule instead)
+# To add: git submodule add https://github.com/HKUDS/LightRAG.git lightRAG_store/src/LightRAG_repo
+
+# Storage directories (regenerable)
+rag_storage/
+test_rag_storage/
+local_rag_storage/
+demo_storage/
+
+# Logs (runtime generated)
+logs/
+*.log
+*.log.*
+
+# Query outputs (runtime generated)
+query_working_dir/**/*.md
+query_working_dir/**/
+!query_working_dir/README.md
+!query_working_dir/EXAMPLE_*.md
+
+# Backups and legacy
+backups/
+legacy/
+*.tar.gz
+*.zip
+*.bak
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.Trash-*

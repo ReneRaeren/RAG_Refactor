@@ -1,0 +1,19 @@
+light_rag:
+  model: ${GEMINI_MODEL:-gemini-2.5-flash}
+  embedding_model: ${GEMINI_EMBEDDING_MODEL:-text-embedding-004}
+  db_url: ${LIGHTRAG_DB_URL:-sqlite:///lightRAG_store/light_rag.db}
+  working_dir: lightRAG_store
+  log_dir: evidence_logs
+
+corpus:
+  manifest_path: data/pdf_manifest.csv
+  pdf_root: data/pdf_raw
+  docling_output_dir: data/docling_out
+
+services:
+  google_api_key_env: GOOGLE_API_KEY
+
+docling:
+  config_path: docling_config.yaml
+  batch_script: scripts/run_docling_batch.sh
+  evidence_log: evidence_logs/docling_runs.csv

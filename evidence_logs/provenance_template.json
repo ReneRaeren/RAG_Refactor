@@ -1,0 +1,20 @@
+{
+  "answer_id": "example-001",
+  "statement": "Paraphrased claim tied to SAF folder source.",
+  "provenance": [
+    {
+      "doc_id": "sample_doc",
+      "folder": "1_SAF_from_algae_HTL_Process",
+      "quote": "Exact quote from the PDF page that supports the claim.",
+      "page": 5,
+      "coordinates": {
+        "x0": 125.4,
+        "y0": 412.7,
+        "x1": 468.2,
+        "y1": 455.9
+      },
+      "docling_path": "pages[4].blocks[12]",
+      "retrieved_at": "2024-01-01T00:00:00Z"
+    }
+  ]
+}

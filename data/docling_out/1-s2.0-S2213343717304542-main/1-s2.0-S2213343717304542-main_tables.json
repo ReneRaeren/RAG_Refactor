@@ -1,0 +1,185 @@
+{
+  "paper_id": "1-s2.0-S2213343717304542-main",
+  "source_json": "/Users/renebuttgen/Paper_review_V3/RAG_DOCLING_LIGHTRAG/data/docling_out/1-s2.0-S2213343717304542-main/1-s2.0-S2213343717304542-main.json",
+  "source_md": "/Users/renebuttgen/Paper_review_V3/RAG_DOCLING_LIGHTRAG/data/docling_out/1-s2.0-S2213343717304542-main/1-s2.0-S2213343717304542-main.md",
+  "extraction_date": "2025-10-17T13:30:05.556600",
+  "total_tables_found": 4,
+  "tables_extracted": 4,
+  "tables": [
+    {
+      "table_id": "Table_1",
+      "paper_id": "1-s2.0-S2213343717304542-main",
+      "source_path": "1-s2.0-S2213343717304542-main",
+      "caption": "",
+      "content_markdown": "| Nomenclature | R T | Gas constant [J mol - 1 K - 1 ] Temperature [K] Weight of catalyst [g] Space time [h] |\n| --- | --- | --- |\n| Symbols Used | W |\n| W/FA0 |\n| A | Reactor cross-sectional area [m 2 ] | z | Position in reactor length [mm] |\n| AAD | Average absolute deviation [%] |\n| D | Reactor internal diameter [m] | Greek Letters |\n| E | Activation energy [J mol - 1 ] |\n| h | Heat transfer coe /uniFB03 cient [kJ m - 2 s - 1 K - 1 ] | ( - Δ H) | Heat of reaction based on component [J mol - 1 ] |\n| L | Length of catalyst bed [m] | λ e /uniFB00 | E /uniFB00 ective thermal conductivity kJ m - 1 s - 1 K - 1 |\n| Mave | Average molecular weight of crude glycerol [g mol - 1 ] | ρ B | Catalyst bulk density [kg/m - 3 ] |\n| P | Pressure [atm] | ρ g | Gas density [kg/m - 3 ] |",
+      "markdown_validation": {
+        "found_in_markdown": true,
+        "content_matches": true,
+        "line_numbers": [
+          38,
+          50
+        ],
+        "similarity_score": 0.0
+      },
+      "context": {
+        "references_in_text": [
+          {
+            "content": "The feed /uniFB02 ows in at z = 0 at a known velocity, mole fraction and temperature. At the central line, the applied symmetry boundary condition sets all variables with a zero gradient. At the outlet, it was assumed that the convective term of the mass and energy transfer prevails [16]. The equation terms are de /uniFB01 ned in Table 1.",
+            "page_no": 3
+          },
+          {
+            "content": "The non-experimental parameters (e.g. e /uniFB00 ective thermal conductivity, e /uniFB00 ective di /uniFB00 usivity, etc.) used in the simulation, as it appears on Table 1, are determined using well-established correlations as described elsewhere [17]. The numerical algorithm considered in this work is based operator splitting scheme in which the species conservation equations are solved /uniFB01 rst, then the energy equation discretizing the system of equations given in 6 together with the energy equation. An upwinding strategy for the convective terms based on the velocity direction is implemented for cell values ( Ci, T ). The system of equations for the concentration may be written as",
+            "page_no": 3
+          },
+          {
+            "content": "Table 1 Operating conditions and parameters used in the reactor model.",
+            "page_no": 4
+          }
+        ],
+        "surrounding_context": [
+          "The feed /uniFB02 ows in at z = 0 at a known velocity, mole fraction and temperature. At the central line, the applied symmetry boundary condition sets all variables with a zero gradient. At the outlet, it was assumed that the convective term of the mass and energy transfer prevails [16]. The equation terms are de /uniFB01 ned in Table 1.",
+          "The non-experimental parameters (e.g. e /uniFB00 ective thermal conductivity, e /uniFB00 ective di /uniFB00 usivity, etc.) used in the simulation, as it appears on Table 1, are determined using well-established correlations as described elsewhere [17]. The numerical algorithm considered in this work is based operator splitting scheme in which the species conservation equations are solved /uniFB01 rst, then the energy equation discretizing the system of equations given in 6 together with the energy equation. An upwinding strategy for the convective terms based on the velocity direction is implemented for cell values ( Ci, T ). The system of equations for the concentration may be written as",
+          "Table 1 Operating conditions and parameters used in the reactor model."
+        ],
+        "page_number": 2
+      },
+      "table_metadata": {
+        "bbox": {
+          "l": 36.1373176574707,
+          "t": 739.1871681213379,
+          "r": 557.8070068359375,
+          "b": 599.1490631103516,
+          "coord_origin": "BOTTOMLEFT"
+        },
+        "page_no": 2,
+        "label": "table"
+      }
+    },
+    {
+      "table_id": "Table_2",
+      "paper_id": "1-s2.0-S2213343717304542-main",
+      "source_path": "1-s2.0-S2213343717304542-main",
+      "caption": "Table 1 Operating conditions and parameters used in the reactor model.",
+      "content_markdown": "| Parameters | Description, units | Values |\n| --- | --- | --- |\n| T0 | Inlet temperature, K | 773 |\n| W/FA0 | Space time, g cat min mol - 1 | 12.71 |\n| dp | Catalyst particle size, mm | 0.8 |\n| D | Internal reactor diameter, inches | 0.5 |\n| L | Packed bed length, mm | 45 |\n| ρ g | Gas Density, kg m 3 | 0.388 |\n| ρ B | Catalyst bulk density, kg m 3 | 8.77 |\n| Cp | Heat capacity, kJ kg - 1 K - 1 | 1.92 |\n| λ e /uniFB00 | E /uniFB00 ective thermal conductivity, W m - 1 K - 1 - | 0.062 |\n| De /uniFB00 | E /uniFB00 ective di /uniFB00 usivity, m 2 s 1 | 0.00010619 |\n| Δ H | Heat of reaction, kJ mol - 1 | 65.2 |\n| A0 | Frequency factor | 2.09 × 10 11 |\n| Utw | Heat transfer coe /uniFB03 cient, Btu h - 1 ft - 2 F - 1 | 5 |\n| E | Activation energy, J mol - 1 | 93700 |\n| Ptot | Total pressure, atm | 1 |\n| yCG 0 | Inlet crude glycerol mole fraction | 0.1 |\n| ysteam 0 | Inlet steam mole fraction | 0.61 |\n| yO2 0 | Inlet oxygen mole fraction | 0.06 |\n| yN2 0 | Inlet nitrogen mole fraction | 0.23 |\n| Mave | Average molecular weight | 24.58 |",
+      "markdown_validation": {
+        "found_in_markdown": true,
+        "content_matches": true,
+        "line_numbers": [
+          38,
+          50
+        ],
+        "similarity_score": 0.0
+      },
+      "context": {
+        "references_in_text": [
+          {
+            "content": "source of oxygen for this study was lab grade air cylinder (Praxair, Regina, Canada). Unlike pure glycerol, crude glycerol contains impurities and unreacted chemicals. The crude glycerol utilized in this study was synthesized in house by mixing the main compounds present in a typical crude glycerol generated during biodiesel production. These model crude glycerol constituents were glycerol, water, methanol, soap, free fatty acids and salts. Hu et al. [18] studied /uniFB01 ve crude glycerol samples and it was found that NaOH and KOH salts were absent. Traces of ashes were found and this can be added using NaCl and KCl [19 -21]. The synthetic crude glycerol produced had an average molecular formula of C2.5H7O2 and an estimated molecular weight of 69.10 g mol -1 . The properties of the synthetic crude glycerol are shown in Table 2.",
+            "page_no": 4
+          },
+          {
+            "content": "Table 2 Synthetic crude glycerol physical properties and composition [13].",
+            "page_no": 4
+          }
+        ],
+        "surrounding_context": [
+          "The feed /uniFB02 ows in at z = 0 at a known velocity, mole fraction and temperature. At the central line, the applied symmetry boundary condition sets all variables with a zero gradient. At the outlet, it was assumed that the convective term of the mass and energy transfer prevails [16]. The equation terms are de /uniFB01 ned in Table 1.",
+          "The non-experimental parameters (e.g. e /uniFB00 ective thermal conductivity, e /uniFB00 ective di /uniFB00 usivity, etc.) used in the simulation, as it appears on Table 1, are determined using well-established correlations as described elsewhere [17]. The numerical algorithm considered in this work is based operator splitting scheme in which the species conservation equations are solved /uniFB01 rst, then the energy equation discretizing the system of equations given in 6 together with the energy equation. An upwinding strategy for the convective terms based on the velocity direction is implemented for cell values ( Ci, T ). The system of equations for the concentration may be written as",
+          "Table 1 Operating conditions and parameters used in the reactor model."
+        ],
+        "page_number": 4
+      },
+      "table_metadata": {
+        "bbox": {
+          "l": 36.1135368347168,
+          "t": 713.5047073364258,
+          "r": 289.1070556640625,
+          "b": 517.0560913085938,
+          "coord_origin": "BOTTOMLEFT"
+        },
+        "page_no": 4,
+        "label": "table"
+      }
+    },
+    {
+      "table_id": "Table_3",
+      "paper_id": "1-s2.0-S2213343717304542-main",
+      "source_path": "1-s2.0-S2213343717304542-main",
+      "caption": "Table 2 Synthetic crude glycerol physical properties and composition [13].",
+      "content_markdown": "| Compound | Mass Fraction (%) | Density (g ml - 1 ) | Molecular Weight (g mol - 1 ) | Purity (%) | Chemical Formula |\n| --- | --- | --- | --- | --- | --- |\n| Glycerol | 45.6 | 1.26 | 92.09 | >99.5 | C3HO3 |\n| Methanol | 11.2 | 0.79 | 32.04 | >99.9 | CH4O |\n| Water | 8.3 | 1.00 | 18.02 | >99.9 | H2O |\n| Soap | 29.1 | 0.87 | 294.51 | >99.0 | C3H31O2K |\n| Oleic Acid | 3.8 | 0.89 | 282.47 | >90.0 | C18H34O2 |\n| Sodium | 1.0 | 2.17 | 58.44 | >99.0 | NaCl |\n| Potassium Chloride | 1.0 | 1.98 | 74.55 | >99.0 | KCl |",
+      "markdown_validation": {
+        "found_in_markdown": true,
+        "content_matches": false,
+        "line_numbers": [
+          38,
+          50
+        ],
+        "similarity_score": 0.0
+      },
+      "context": {
+        "references_in_text": [
+          {
+            "content": "A comparison of the outlet concentration predicted by the model with the output measured by the gas chromatograph analysis is shown in Table 3. Measured fractions given on Table 3 are obtained taking the average of six data points after the steady state has been reached. The standard deviation for experimental conversion data was determined to be less than 1.22%.",
+            "page_no": 5
+          },
+          {
+            "content": "Table 3 Product compositions (measured and model predicted) at T of 923 K and W/FA0 of 0.1 h.",
+            "page_no": 5
+          }
+        ],
+        "surrounding_context": [
+          "The feed /uniFB02 ows in at z = 0 at a known velocity, mole fraction and temperature. At the central line, the applied symmetry boundary condition sets all variables with a zero gradient. At the outlet, it was assumed that the convective term of the mass and energy transfer prevails [16]. The equation terms are de /uniFB01 ned in Table 1.",
+          "The non-experimental parameters (e.g. e /uniFB00 ective thermal conductivity, e /uniFB00 ective di /uniFB00 usivity, etc.) used in the simulation, as it appears on Table 1, are determined using well-established correlations as described elsewhere [17]. The numerical algorithm considered in this work is based operator splitting scheme in which the species conservation equations are solved /uniFB01 rst, then the energy equation discretizing the system of equations given in 6 together with the energy equation. An upwinding strategy for the convective terms based on the velocity direction is implemented for cell values ( Ci, T ). The system of equations for the concentration may be written as",
+          "Table 1 Operating conditions and parameters used in the reactor model."
+        ],
+        "page_number": 4
+      },
+      "table_metadata": {
+        "bbox": {
+          "l": 305.31243896484375,
+          "t": 714.7565994262695,
+          "r": 557.771484375,
+          "b": 592.6620788574219,
+          "coord_origin": "BOTTOMLEFT"
+        },
+        "page_no": 4,
+        "label": "table"
+      }
+    },
+    {
+      "table_id": "Table_4",
+      "paper_id": "1-s2.0-S2213343717304542-main",
+      "source_path": "1-s2.0-S2213343717304542-main",
+      "caption": "Table 3 Product compositions (measured and model predicted) at T of 923 K and W/FA0 of 0.1 h.",
+      "content_markdown": "| Component | Measured mole fraction% | Predicted mole fraction% | Absolute Deviation % |\n| --- | --- | --- | --- |\n| H2 | 40.09 | 37.72 | 5.91 |\n| CO2 | 21.16 | 23.21 | 9.69 |\n| O2 | 0.01 | 0.01 | 0 |\n| N2 | 31.68 | 32.28 | 1.89 |\n| CH4 | 7.06 | 5.80 | 17.85 |",
+      "markdown_validation": {
+        "found_in_markdown": true,
+        "content_matches": false,
+        "line_numbers": [
+          38,
+          50
+        ],
+        "similarity_score": 0.0
+      },
+      "context": {
+        "references_in_text": [],
+        "surrounding_context": [
+          "The feed /uniFB02 ows in at z = 0 at a known velocity, mole fraction and temperature. At the central line, the applied symmetry boundary condition sets all variables with a zero gradient. At the outlet, it was assumed that the convective term of the mass and energy transfer prevails [16]. The equation terms are de /uniFB01 ned in Table 1.",
+          "The non-experimental parameters (e.g. e /uniFB00 ective thermal conductivity, e /uniFB00 ective di /uniFB00 usivity, etc.) used in the simulation, as it appears on Table 1, are determined using well-established correlations as described elsewhere [17]. The numerical algorithm considered in this work is based operator splitting scheme in which the species conservation equations are solved /uniFB01 rst, then the energy equation discretizing the system of equations given in 6 together with the energy equation. An upwinding strategy for the convective terms based on the velocity direction is implemented for cell values ( Ci, T ). The system of equations for the concentration may be written as",
+          "Table 1 Operating conditions and parameters used in the reactor model."
+        ],
+        "page_number": 5
+      },
+      "table_metadata": {
+        "bbox": {
+          "l": 305.5400390625,
+          "t": 484.5768737792969,
+          "r": 557.861572265625,
+          "b": 407.2457580566406,
+          "coord_origin": "BOTTOMLEFT"
+        },
+        "page_no": 5,
+        "label": "table"
+      }
+    }
+  ]
+}

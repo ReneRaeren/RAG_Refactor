@@ -1,0 +1,258 @@
+{
+  "doc_id": "Wandelt_2025",
+  "source_path": "data/docling_out/Wandelt_2025/Wandelt_2025.md",
+  "sections": [
+    {
+      "heading": "Sustainable aviation fuels: A meta-review of surveys and key challenges",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Sebastian Wandelt a, Yahua Zhang b, Xiaoqian Sun a,∗ a School of Electronic and Information Engineering, Beihang University, Beijing, China b UniSA Aviation, STEM unit, University of South Australia, Adelaide, SA, Australia",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "Keywords",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Sustainable aviation fuel",
+          "score": 0.9999999403953552,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "Saf",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Feedstock Emissions Meta-review Sustainable aviation fuel (SAF) offers various pathways to mitigate the aviation industry’s significant carbon footprint. Over the past years, the SAF research landscape has seen a proliferation of overview/survey papers across diverse domains, driven by an increasing number of primary studies. The fragmentation of these papers across disciplinary boundaries, however, has a strong potential to prevent a comprehensive understanding of SAF state of the art and advancements. In this meta-review, we synthesize insights from the extant SAF survey literature. By systematically analyzing over 60 survey/overview papers on feedstock production, fuel synthesis technologies, lifecycle assessments, policy frameworks, economic viability, and intersections thereof, our review identifies recurring themes and emerging technologies regarding SAF research. Our meta-review also underscores the need of orchestrated future research efforts, by consolidating the top-10 fragmented SAF challenges across all surveys. We highlight feedstock availability problems, opportunities for scaling up production while maintaining sustainability criteria, fostering cooperation, and harmonizing SAF certification standards, among others. Our meta-review seeks to serve as a navigational tool for researchers, policymakers, and industry stakeholders alike, laying the foundation for a more effective and impactful orchestration of future work towards decarbonizing global aviation.",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "1. Introduction",
+      "tag": "big_chunk",
+      "paragraphs": [
+        {
+          "text": "The air transportation industry is under pressure to reduce emissions due to its growing contribution to global greenhouse gas emissions, which conflicts with international climate targets like the Paris Agreement (Bergero et al., 2023; Brazzola, Patt, & Wohland, 2022; Delbecq, Fontane, Gourdain, Planès, & Simatos, 2023; Gössling & Lyle, 2021). Moreover, public awareness of aviation’s environmental impact has increased, leading to heightened demand for sustainable travel options and regulatory scrutiny from governments and environmental organizations (Chiambaretto et al., 2021; Crouse, Box, Winter, & Rice, 2024; Filimonau, Mika, & Pawlusiński, 2018; Rosario et al., 2024); leading to a challenging period for air transportation stakeholders (Wandelt, Antoniou et al., 2024; Wandelt, Blom et al., 2024). Fig. 1 provides a comprehensive visualization of trends in global air transportation in the last three decades, based on data from Bergero et al. (2023), highlighting the sector’s sustainability challenge. Fig. 1(a) shows the growth in passenger demand measured in billion passengerkilometers from 1990 to 2020. The COVID-19 pandemic caused a sharp decline in 2020, but has rebounded by the year 2024 (data not fully available). Driven by globalization, economic development, and consumer demand for air travel, future increases in demand are expected. ![](images/483c993da647ec23d1342e48f9bc8e38ad083ce2e4ffc52e746dd6b7f9817c1b.jpg) ![](images/8e2c9e6219fcf32d498d30f35b75b4b68586dd92f8689a1434a2ad41b37d75e3.jpg) The dominating role of SAFs in decarbonizing the aviation industry resulted in a rapidly growing body of primary studies in years, mainly driven by the urgency to meet international climate goals. Researchers have explored a wide range of SAF feedstocks, conversion technologies, and lifecycle impacts, resulting in a diverse and expansive literature base. As the number of primary studies has grown, however, the need to synthesize this vast knowledge as well, leading to an equally prolific ‘‘explosion of reviews’’; see Fig. 2 for the yearly number of new review/overview papers on SAF, based on our search in Web of Science, Scopus, and Google Scholar. These reviews aim to consolidate findings from various subdomains in a highly fragmented research landscape. While reviews are essential for understanding the state of the art, their sheer number and scattered focus can create challenges of their own. This fragmentation mirrors the issues caused by the proliferation of primary research, with overlapping scopes, inconsistencies in methodology, and occasional redundancy. As review papers multiply, it becomes increasingly difficult for researchers to identify which reviews are most relevant, comprehensive, or authoritative. These observations underscore the need for a meta-review to orchestrate the wealth of information into a coherent framework for future progress. In this study, we provide a meta review of surveys/overview papers on SAF. To identify relevant reviews on SAFs, a systematic search was conducted using two widely recognized academic databases, Scopus and Web of Science. The search employed carefully selected keywords such as ‘‘sustainable aviation fuel’’, ‘‘biofuel aviation’’ ‘‘alternative jet fuel’’, combined with ‘‘review’’ and ‘‘survey’’. Boolean operators and filters were applied to refine the results, ensuring that only review papers were included, excluding primary research articles. A post-filtering process was conducted to ensure the relevance of the reviews, based on screening titles and abstracts, leading to 65 relevant review papers. This rigorous search and filtering methodology not only ensured the relevance of the selected literature but also provided a foundation for understanding recurring themes. In addition to providing a chartered map for SAF research, we have also extracted the top-10 mentioned challenges from the 65 review papers surveyed in our study. We hope that our meta-review can contribute to restoring clarity and purpose to the growing body of SAF (review) literature, ensuring that it serves as a guide to advancing knowledge in the field. The remainder of this study is structures as follows. Section 2 provides an overview on SAF pathways and their potential for emissions reductions. Section 3 presents the results of our meta review over the extant literature regarding SAF as well as a set of highly important challenges to address by the community. Section 4 concludes this study. <table><tr><td>Abbreviation</td><td>Full name</td><td>Feedstocks</td><td>Key process</td></tr><tr><td>FT-SPK</td><td>Fischer-Tropsch Synthetic Paraffinic Kerosene</td><td>Biomass, Municipal Solid Waste</td><td>Gasification → Fischer-Tropsch synthesis → Hydroprocessing</td></tr><tr><td>FT-SPK/A</td><td>FischerTropsch Synthetic Paraffinic Kerosene with Aromatics</td><td>Biomass, Municipal Solid Waste</td><td>Gasification → Fischer-Tropsch synthesis → Hydroprocessing + Aromatics</td></tr><tr><td>HEFA-SPK</td><td>Hydroprocessed Esters and Fatty Acids Synthetic Paraffinic Kerosene</td><td>Used Cooking Oil, Animal Fats, Algae</td><td>Lipid Hydrotreatment → Hydrocracking → Hydroprocessing</td></tr><tr><td>ATJ-SPK</td><td>Alcohol-to-Jet Synthetic Paraffinic Kerosene</td><td>Ethanol, Isobutanol</td><td>Fermentation → Dehydration → Oligomerization → Hydrogenation</td></tr><tr><td>CHJ-SPK</td><td>Catalytic Hydrothermolysis Synthetic Paraffinic Kerosene</td><td>Lipid-based Feedstocks</td><td>Hydrothermal Liquefaction → Catalytic Conversion → Hydroprocessing</td></tr><tr><td>HFS-SIP</td><td>Hydroprocessed Fermented Sugars Synthetic Iso-Paraffin</td><td>Sugars from Biomass (e.g., Sugarcane)</td><td>Fermentation → Hydroprocessing</td></tr><tr><td>Co-processing</td><td>Co-processing in Refineries</td><td>Biomass-derived Oils, Fats</td><td>Co-processed with crude oil in conventional refinery operations</td></tr><tr><td>HHC-SPK</td><td>Hydroprocessed Hydrocarbons, Esters, and Acids</td><td>Genetically Engineered Feedstocks</td><td>Hydroprocessing of engineered hydrocarbons or esters</td></tr><tr><td>PtL or e-Fuels</td><td>Power-to-Liquid/Electrofuels</td><td>CO2 (Captured) + Renewable Electricity</td><td>Electrolysis → Syngas Synthesis → Fischer-Tropsch Synthesis → Hydroprocessing</td></tr></table>",
+          "score": 0.9999999403953552,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "2. Sustainable aviation fuels",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "SAFs are a class of fuels designed to provide a cleaner alternative to conventional petroleum-based jet fuel (Bauen, Bitossi, German, Harris, & Leow, 2020; Doliente et al., 2020; Wei et al., 2019). Derived from renewable or waste-based feedstocks, SAFs can achieve significant reductions in greenhouse gas emissions over their lifecycle (Hu et al., 2022; Kurzawska-Pietrowicz, 2023; Michaga, Michailos, Hughes, Ingham, & Pourkashanian, 2021). Unlike alternative propulsion systems, e.g., electric or hydrogen, SAFs are so-called ‘‘drop-in’’ fuels, meaning they can seamlessly integrate into existing aircraft and fueling infrastructure without modifications, ensuring immediate compatibility (Smith et al., 2017; Wang, Ting, & Zhao, 2024). This makes SAFs an viable option for decarbonizing aviation while more transformative technologies mature. The American Society for Testing and Materials (ASTM) has certified several pathways, under compatibility with existing infrastructure and, particularly, engines; see Table 1 for an overview. In total, nine pathways are currently certified, with differences in feedstocks, technological maturity, and scalability. FT-SPK and FT-SPK/A integrate gasification and Fischer–Tropsch synthesis to convert biomass and municipal solid waste into hydrocarbons, with FT-SPK/A including aromatics to enhance compatibility. HEFA-SPK derive fuel from lipidbased feedstocks such as used cooking oil and algae via hydrotreatment, making it a commercially rather interesting option. ATJ-SPK uses alcohol intermediates, which are converted through dehydration and oligomerization. CHJ-SPK relies on hydrothermal liquefaction of lipid feedstocks, producing SAF through catalytic conversion. HFS-SIP focuses on sugar fermentation to hydrocarbons but has limited blend potential. HHC-SPK use genetically engineered feedstocks for tailored hydrocarbon production. Finally, PtL or e-Fuels synthesize hydrocarbons from captured ${ \\mathrm { C O } } _ { 2 }$ and renewable electricity, offering a pathway with significant long-term sustainability potential. Lifecycle emissions provide a comprehensive perspective, spanning feedstock acquisition, processing, transport, and combustion, provide an important aspect regarding the environmental impact of aviation fuels; see Fig. 3 for an overview of estimated lifecycle emissions. Conventional jet fuel exhibits the highest lifecycle emissions, predominantly arising from combustion. In contrast, all SAFs achieve significant emission reductions across their lifecycle. Among the nine SAF pathways, FT-SPK and FT-SPK/A utilize biomass or municipal solid waste feedstocks, with slightly elevated processing emissions in FT-SPK/A due to the synthesis of aromatic compounds. HEFA-SPK emerges as one of the most efficient pathways, leveraging lipid-based feedstocks such as used cooking oil and algae, achieving minimal feedstock and processing emissions. ATJ-SPK and CHJ-SPK have a complex conversion processes, leading to slightly higher processing emissions. HFS-SIP demonstrates fewer process efficiencies. Co-processing integrates biomass-derived oils with crude oil in conventional refineries, offering moderate emission reductions. HHC-SPK relies on genetically engineered feedstocks, achieving emissions reductions similar to HEFASPK. Lastly, PtL/e-Fuels have near-zero feedstock emissions but higher processing emissions due to energy-intensive electrolysis and synthesis. There exist various international and national initiatives to accelerate the adoption of SAFs. One notable global effort is the Carbon Offsetting and Reduction Scheme for International Aviation2 (CORSIA), established by the International Civil Aviation Organization (ICAO) in the year 2016. CORSIA aims to cap net ${ \\mathrm { C O } } _ { 2 }$ emissions from international flights through a three-way strategy: promoting the use of SAFs, improving operational efficiency, and implementing carbon offsetting mechanisms. SAFs play a central role inside CORSIA. To meet CORSIA’s goals, countries and airlines are incentivized to adopt SAFs, supported by carbon credit systems that account for their lower emissions. Fig. 4 visualizes the aspirated changes in the percentage contribution of different fuel and emission reduction strategies in aviation from 2025 to 2050, based on the long-term global aspirational goal established during the 41st assembly of the ICAO. Each layer in the stacked line chart represents a specific category’s normalized share, adding up to a total of $1 0 0 \\%$ at any given year. The largest section at the bottom corresponds to conventional fuels, dominating the contribution in 2025 but declining steadily over time, accounting for less than $2 0 \\%$ of the total by 2050. Biomass SAFs rise sharply in contribution after 2030, reflecting advancements in SAF production and adoption. Similarly, the share of technology improvements – such as fuel-efficient engines and next-generation aircraft designs – increases consistently, becoming one of the major contributors by 2050. Gaseous waste SAFs show moderate growth, indicating their emerging but slower adoption rate compared to biomass-based alternatives. The contribution of optimized flight operations and ground operations, grows moderately throughout the period. Other measures, including atmospheric ${ \\mathrm { C O } } _ { 2 }$ SAF, gain a more prominent role after 2040. ![](images/4f9707a4e177e44ab845375eed33f088030a9379cdd5943fb165f37660c972d1.jpg) Lifecycle Emissions by Pathway and Category ![](images/c235c5b33bf637302d010e7d16187d8621378d4fda8d52eb14b09bf892ca4c68.jpg) At the national level, several governments/institutions have implemented policies to promote SAF research, production, and deployment. In the United States, the Sustainable Aviation Fuel Grand Challenge3 aims to produce three billion gallons of SAF annually by 2030 and achieve net-zero emissions by 2050. Similarly, the European Union’s ReFuelEU4 Aviation Initiative mandates a minimum SAF blending percentage, gradually increasing over time, to drive SAF production and integration into the aviation fuel supply chain. China5 and India6 have also taken steps by investing in SAF research and pilot projects focused on feedstocks like municipal waste and biomass. These international and national policies not only create an enabling environment for SAF adoption but also encourage cross-border collaboration in scaling SAF technologies, fostering innovation, and reducing costs.",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3. Meta review",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Our meta-review helps synthesizing the extensive body of extant SAF research. We have identified and examined 65 survey/overview papers that contribute to understanding SAF development. Table 2 reports the top-20 highly cited reviews. Given the diverse, yet potentially overlapping nature of these and other reviews regarding SAF introduction, our meta-review is important in consolidating insights from the extant literature, bridging fragmented perspectives and facilitating crossdisciplinary understanding. Below, we provide an aggregated summary of the focus and major contributions of all 65 survey/overview papers in our meta review and derive a set of ten important challenges for a successful SAF implementation. Scaling SAF production has been widely examined in the extant review literature (Chiaramonti et al., 2021; Lau et al., 2024; Marszałek & Lis, 2022). A range of overview papers, including (Braun, Grimme, & Oesingmann, 2024; Grim et al., 2022; Peters, Alves, & Onwudili, 2023), focus on the potential of PtL technologies, which could enable significant reductions in greenhouse gas emissions through feedstock diversification. Duarte, Pimenta, and de Matos Jorge (2024), Zhang et al. (2023) provide novel insights into synthesis pathways, with Duarte et al. (2024) advocating for steam reforming over dry reforming due to the latter’s catalyst deactivation challenges. Zhang et al. (2023), on the other hand, introduces synthetic biology and biomanufacturing techniques to convert methane and ${ \\mathrm { C O } } _ { 2 }$ into SAF, achieving significant greenhouse gas reductions. These studies are complemented by Hirunsit, Senocrate, Gómez-Camacho, and Kiefer (2024), Song, Li, and Liu (2024), which focus on specific technical routes such as the methanol route and SAF combustion performance, calling for further studies on ASTM-approved and emerging SAFs to ensure their viability at scale. Shehab, Moshammer, Franke, and Zondervan (2023) highlights that while the EU has sufficient sustainable feedstocks for short- to medium-term SAF targets, long-term demand will require technological diversification. Kurzawska-Pietrowicz (2023), Qasem et al. (2024), Zahid, Nazir, Chiang, Christo, and Ameen (2024) explore advancements in SAF production processes, focusing on HEFA as a leading SAF production technique, as well as algae and waste residues as promising feedstocks due to their low indirect land-use change values. Additionally, Singh, Panda, and Singh (2024), Zhang et al. (2024) focus on technologies like zeolites for deoxygenation processes and strategies to reduce production costs while lowering carbon intensity. KurzawskaPietrowicz and Jasiński (2024) emphasize the need for coprehensive fuel certification to meet climate goals. <table><tr><td>Reference</td><td>Title</td><td>Citations</td></tr><tr><td>Wei et al. (2019)</td><td>Renewable bio-jet fuel production for aviation: A review</td><td>355</td></tr><tr><td>Doliente et al. (2020)</td><td>Bio-aviation fuel: a comprehensive review and analysis of the supply chain components</td><td>215</td></tr><tr><td>Ng, Farooq, and Yang (2021)</td><td>Global biorenewable development strategies for sustainable aviation fuel production</td><td>214</td></tr><tr><td>Bauen et al. (2020)</td><td>Sustainable Aviation Fuels: Status, challenges and prospects of drop-in liquid fuels, hydrogen and electrification in aviation</td><td>167</td></tr><tr><td>Chiaramonti (2019)</td><td>Sustainable aviation fuels: the challenge of decarbonization</td><td>159</td></tr><tr><td>Abrantes, Ferreira, Silva, and Costa (2021)</td><td>Sustainable aviation fuels and imminent technologies-CO2 emissions evolution towards 2050</td><td>145</td></tr><tr><td>Cabrera and de Sousa (2022)</td><td>Use of sustainable fuels in aviation—a review</td><td>133</td></tr><tr><td>Holladay, Abdullah, and Heyne (2020)</td><td>Sustainable aviation fuel: Review of technical pathways</td><td>125</td></tr><tr><td>Shahriar and Khanal (2022)</td><td>The current techno-economic, environmental, policy status and perspectives of sustainable aviation fuel (SAF)</td><td>122</td></tr><tr><td>Heyne, Rauch, Le Clercq, and Colket (2021)</td><td>Sustainable aviation fuel prescreening tools and procedures</td><td>116</td></tr><tr><td>Afonso et al. (2023)</td><td>Strategies towards a more sustainable aviation: A systematic review</td><td>97</td></tr><tr><td>Zhang, Butler, and Yang (2020)</td><td>Recent trends, opportunities and challenges of sustainable aviation fuel</td><td>84</td></tr><tr><td>Capaz, Guida, Seabra, Osseweijer, and Posada (2021)</td><td>Mitigating carbon emissions through sustainable aviation fuels: costs and potential</td><td>70</td></tr><tr><td>Emmanouilidou, Mitkidou, Agapiou, and Kokkinos (2023)</td><td>Solid waste biomass as a potential feedstock for producing sustainable aviation fuel: a systematic review</td><td>68</td></tr><tr><td>Martinez-Valencia, Garcia-Perez, and Wolcott (2021)</td><td>Supply chain configuration of sustainable aviation fuel: Review, challenges, and pathways for including environmental and social benefits</td><td>65</td></tr><tr><td>Ansell (2023)</td><td>Review of sustainable energy carriers for aviation: Benefits, challenges, and future viability</td><td>52</td></tr><tr><td>Vardon, Sherbacow, Guan, Heyne, and Abdullah (2022)</td><td>Realizing &quot;net-zero-carbon&quot; sustainable aviation fuel</td><td>52</td></tr><tr><td>Teoh et al. (2022)</td><td>Targeted use of sustainable aviation fuel to maximize climate benefits</td><td>50</td></tr><tr><td>Kramer et al. (2022)</td><td>Perspectives on fully synthesized sustainable aviation fuels: direction and opportunities</td><td>46</td></tr><tr><td>Hu et al. (2022)</td><td>Strategies to mitigate carbon emissions for sustainable aviation: A critical review from a life-cycle perspective</td><td>43</td></tr></table> Circular economy principles and the utilization of waste are highlighted in various surveys (Khalifa, Alherbawi, Bicer, & Al-Ansari, 2024; Madugu & Lea-Langton, 2024; Xu, Zhang, Deng, Lee, Wang, & Li, 2025). These studies advocate for coordinated policies to ensure the successful scaling of SAF production. Xu et al. (2025) adds that global efforts in policy coordination and supply chain management are critical to achieve aviation decarbonization. Similarly, Anderson, Mueller, Hoard, Sanders, and Rijkhoff (2022), Raman, Gunasekar, Dávid, Nedungadi, et al. (2024) advocate for incorporating social science approaches into SAF research to comprehensively address the economic, regulatory, and societal challenges. Michaga et al. (2021) emphasizes the need for techno-economic analysis and life-cycle assessment to evaluate SAF production processes. Furthermore, Dinçer, Yirmibeşoğlu, Bilişli, Arık, and Akgün (2024), Meinert (2024), Sharno and Mahmud (2024), Yakovlieva and Boichenko (2022) discuss the importance of global cross-industry collaborations and the establishment of infrastructure compatibility to overcome commercialization challenges, while (Khujamberdiev & Cho, 2024; Calderon et al., 2024) stress the need for harmonizing policies and fostering collaboration among stakeholders to meet SAF production targets by 2050. The socio-economic and regulatory dimensions of SAF development are also extensively covered in the literature. Amhamed, Al Assaf, Le Page, and Alrebei (2024), Delbecq et al. (2023), Kurzawska (2021), Watson et al. (2024) advocate for integrating broader environmental, ethical, and economic considerations into SAF strategies, emphasizing the importance of aligning SAF development with global climate goals, such as those set in the Paris Agreement. Additionally, Detsios et al. (2023), IEA Bioenergy (2021), Watson et al. (2024) underline the urgency of policy interventions and the role of techno-economic analyses. The potential of alternative feedstocks is explored in Phippen, Rhykerd, Sedbrook, Handel, and Csonka (2022), Rony et al. (2023), both stressing the need for feedstocks that do not compete with food crops, while also being economically viable. Grimme (2023) outlines the economic challenges of SAF adoption, noting the importance of government mandates. Finally, Hooda and Yadav (2023) stresses sustainable finance’s role. de Oliveira, Mosquéra, Martins, Serrano, Bispo, Vergara, Saiki, Neumann, and Gonçalves (2024), Wang et al. (2024) focus on the integration of advanced technologies like machine learning and graph theory into SAF research, highlighting the potential of data-driven approaches to optimize fuel compositions and accelerate innovation. Bibliometric analyses, such as those by Aygün, Sağbaş, and Erdoğan (2023), Dinçer et al. (2024), Duarte, de França Lopes, Pimenta, and de Matos Jorge (2023), capture the rapid growth in SAF research since 2020, focusing on themes like energy efficiency, emission reductions, and nanotechnology applications for improving combustion. ![](images/82e6537eee9759ca066be0eabe37f11cbdc0a187c46e9e0edb8b1ebd38e64b2a.jpg) Based on the survey/overview papers covered in our meta review, we have performed an analysis of the most important challenges raised in each of the papers. Fig. 5 summarizes the top-ranked challenges in decreasing order of being frequency. We discuss these most frequently raised challenges in detail below.",
+          "score": 0.9999999403953552,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.1. Challenge 1: Feedstock availability",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Feedstock availability is the frequently cited SAF-related challenge. The availability of these feedstocks is limited by various factors, including land competition, seasonal variability, and logistical constraints. Several papers highlight that feedstock supply is often subject to market fluctuations, regulatory policies, and competing demands from other industries. For instance, used cooking oil is a promising feedstock for SAF production but is limited in quantity and suffers from inconsistent quality, making it unsuitable for large-scale applications (Zahid et al., 2024). Similarly, agricultural waste, while abundant, often faces logistical challenges in collection, processing, and storage (Calderon et al., 2024). Furthermore, as demand for SAF will increase further, competition for these feedstocks from other biofuel sectors or food production could drive up prices and reduce availability. To address these issues, there is a need for better feedstock forecasting and diversified sourcing. Additionally, innovation in feedstock alternatives like algae or lignocellulosic biomass could help mitigate the pressure on conventional sources and ensure the long-term sustainability of SAF production (Cabrera & de Sousa, 2022; Wei et al., 2019).",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.2. Challenge 2: Technological advancements/process optimization",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "The major purpose of technological advancements is to make SAF production more cost-effective and efficient. Current technologies face significant challenges related to energy efficiency, catalyst development, and process optimization (Grim et al., 2022; Shahriar & Khanal, 2022). Their commercial viability is hindered by high production costs and energy-intensive processes. Moreover, existing production methods require continuous optimization to reduce costs and improve performance. Particularly, the development of robust catalysts for alternative feedstocks such as lignocellulosic biomass or algae remains a critical challenge (Detsios et al., 2023; Rony et al., 2023). In addition, achieving consistent fuel quality and compliance with American Society for Testing and Materials (ASTM) standards is another hurdle for SAF technology advancements (Holladay et al., 2020). Process optimization, alongside improvements in renewable electricity access and the use of emerging technologies such as machine learning for process control, could offer significant improvements (Hooda & Yadav, 2023; Watson et al., 2024).",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.3. Challenge 3: Cost reduction",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Compared to conventional jet fuels, SAF production costs are relatively high, mainly due to the expensive feedstocks and energyintensive processes involved in production (Grimme, 2023; Shahriar & Khanal, 2022). Feedstock prices, especially for bio-based SAF derived from feedstocks like used cooking oil or algae, contribute to production costs (Phippen et al., 2022; Zahid et al., 2024). Innovations in feedstock availability, process efficiency, and alternative production pathways are essential for cost reduction. Most technologies are still in early stages and require further research to reduce costs (Grim et al., 2022; Grimme, 2023). Moreover, achieving economies of scale is crucial in driving down costs, allowing for more efficient operations and lower per-unit costs (Teoh et al., 2022). Subsidies and mandates, play a key role in lowering costs by supporting early-stage projects and encouraging investment (Sharno & Mahmud, 2024).",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.4. Challenge 4: Policy support and regulatory frameworks",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Insufficient or inconsistent global policies potentially induce uncertainty for investors and stakeholders (Khujamberdiev & Cho, 2024; Kurzawska-Pietrowicz, 2023). Clear and stable policies are essential for incentivizing SAF production and use (Grimme, 2023; Sharno & Mahmud, 2024). Especially the aviation sector requires strong international collaboration to establish standardized frameworks that address feedstock sustainability, lifecycle emissions, and certification processes (Cabrera & de Sousa, 2022; Zhang et al., 2024). Policy tools such as subsidies, tax credits, and blending mandates can play an important role in reducing the economic burden on producers and encouraging investment (Teoh et al., 2022; Zahid et al., 2024). Additionally, regulatory frameworks must integrate socio-economic and environmental dimensions, ensuring that SAF production does not adversely impact food security, biodiversity, or water resources (Delbecq et al., 2023; Hu et al., 2022). A long-term vision that combines stringent emissions reduction targets with mechanisms to monitor/enforce compliance is required (Braun et al., 2024; Watson et al., 2024).",
+          "score": 0.9999999403953552,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.5. Challenge 5: Economic viability",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Economic viability remains another significant barrier to the global adoption (Holladay et al., 2020; Shahriar & Khanal, 2022), exacerbated by limited feedstock availability (Grim et al., 2022; Zhang et al., 2024). Achieving cost parity with fossil-based fuels requires substantial investment in research, development, and infrastructure (Kurzawska, 2021; Sharno & Mahmud, 2024). Additionally, one needs to escape a potential ‘‘chicken-and-egg’’ scenario, where low demand limits production volume, but low production volume keeps costs high (Kramer et al., 2022; Shehab et al., 2023). This can mainly be solved through policy-driven financial mechanisms (Hooda & Yadav, 2023; Raman et al., 2024) and collaborative funding models (Aygün et al., 2023; Madugu & Lea-Langton, 2024). Long-term values include co-benefits like reduced greenhouse gas emissions, enhanced energy security, and job creation in emerging biofuel industries (Bauen et al., 2020; Doliente et al., 2020).",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.6. Challenge 6: Sustainability and environmental impact",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "While SAF offers the clear potential to significantly reduce greenhouse gas emissions, concerns remain regarding the environmental trade-offs across its life cycle (Capaz et al., 2021; Chiaramonti, 2019; Marszałek & Lis, 2022; Zhang et al., 2024). Furthermore, the production/processing of SAF can result in emissions and environmental impacts that offset some of the potential climate benefits (Emmanouilidou et al., 2023; Hirunsit et al., 2024). Lifecycle assessments and technoeconomic analyses are essential to quantify and minimize SAF’s environmental footprint, ensuring that its benefits are not undermined by hidden costs (Michaga et al., 2021; Raman et al., 2024). Innovations in feedstock diversification, waste valorization, and cleaner production technologies can help mitigating these concerns early (Duarte et al., 2024; Calderon et al., 2024). Achieving sustainability also requires harmonized international standards and certifications that align environmental goals with SAF production and usage (Delbecq et al., 2023; Kurzawska-Pietrowicz, 2023).",
+          "score": 0.9999999403953552,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.7. Challenge 7: Collaboration and stakeholder engagement",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Complex SAF production and deployment requires coordinated efforts among governments, industry players, researchers, and local communities (Kramer et al., 2022; Yakovlieva & Boichenko, 2022). Effective engagement ensures that diverse interests, including environmental concerns, economic viability, and energy security, are harmonized within SAF development strategies (Martinez-Valencia et al., 2021; Wang et al., 2024). This is particularly important in balancing policy frameworks with industry goals to meet ambitious decarbonization targets (Khujamberdiev & Cho, 2024; Raman et al., 2024). The aviation sector should seek cross-industry collaboration, including partnerships with agriculture, waste management, and energy sectors (KurzawskaPietrowicz & Jasiński, 2024; Calderon et al., 2024). Meanwhile, fostering international partnerships is critical to harmonizing regulatory frameworks and sharing best practices (Holladay et al., 2020; Zhang et al., 2020). A lack of strong stakeholder collaboration can hinder SAF’s adoption by creating disjointed policies and fragmented supply chains.",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.8. Challenge 8: Supply chain and infrastructure development",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "SAF often rely region-specific feedstocks, requiring specialized collection, transportation, and processing facilities, posing logistical and economic challenges (Martinez-Valencia et al., 2021; Calderon et al., 2024). Accordingly, the integration of SAF into existing aviation supply chains demands significant infrastructure modifications. Nevertheless, SAF compatibility with current fuel storage, blending, and distribution systems is essential to avoid costly overhauls (Marszałek & Lis, 2022; Rony et al., 2023). Airports must invest in infrastructure for SAF storage and blending while ensuring compliance with safety and environmental standards (Kurzawska-Pietrowicz, 2023; Lau et al., 2024). Efficient and transparent supply chain coordination is also important to address regional feedstock disparities and ensure steady SAF availability (de Oliveira et al., 2024; Xu et al., 2025). Additionally, scaling SAF production requires the establishment of localized production hubs to minimize transportation emissions and costs (Khujamberdiev & Cho, 2024; Peters et al., 2023).",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.9. Challenge 9: Scalability",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Current SAF production volumes fall far short of meeting the growing demand for aviation fuel (Capaz et al., 2021; Chiaramonti et al., 2021). Technological advancements are essential to increase the yield of SAF from available feedstocks and overcome technical bottlenecks, accompanied by substantial investment to achieve commercial viability at scale (Emmanouilidou et al., 2023; Grim et al., 2022). The lack of integrated production systems exacerbates the scalability issue (Peters et al., 2023). Additionally, scaling SAF production involves addressing infrastructure challenges, such as establishing upgrading blending facilities at airports and global cooperation/coordination (Kramer et al., 2022; Rony et al., 2023). Achieving scalability in SAF production requires a multifaceted approach that integrates feedstock diversification, technological innovation, infrastructure development, and strong policy support to meet the aviation industry’s decarbonization goals.",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "3.10. Challenge 10: Conversion technology and process innovation",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Current processes are energy-intensive, involve complex chemical reactions, and yield limited quantities of SAF, reducing their efficiency (Hirunsit et al., 2024; Shahriar & Khanal, 2022). Innovations in catalyst design and process engineering are vital to improving conversion efficiencies (Dinçer et al., 2024; Holladay et al., 2020). Similarly, emerging technologies like PtL offer a promising avenue by leveraging renewable electricity and captured carbon dioxide to produce synthetic SAF (Grim et al., 2022). The lack of comprehensive databases on fuel properties and standardized testing protocols poses additional barriers to process innovation. Here, non-destructive measurement techniques and computational modeling tools can play a crucial role in accelerating the development of optimized SAF pathways (Heyne et al., 2021).",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "4. Conclusions",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Our review of more than 60 surveys regarding SAF highlights significant advancements and ongoing challenges for achieving widespread adoption. Feedstock availability requiring further optimization to meet long-term demands sustainably. Efforts in technological advancements and process optimization have yielded promising breakthroughs; however, scalability and cost reduction remain major barriers. The role of policy support and regulatory frameworks is pivotal and economic viability remains closely tied to policy mechanisms and market dynamics, while sustainability and environmental impacts underscore the importance of rigorous lifecycle analyses to ensure genuine climate benefits. We hope that our meta-review assists the community be synthesizing the literature and clarifying the most important challenges. Collectively, these findings underscore the need for a orchestrated efforts to overcome barriers and realize the enormous potential of SAF for sustainable aviation. However, it should be noted that the existing SAF literature has not fully covered all the potential challenges. For example, the world is experiencing rising geopolitical tensions, which can restrict international collaboration on SAF research and development, disrupt the global supply chain of SAF, and dampen the effort on reducing SAF cost, thereby posing a significant challenge to SAF production and adoption. Future works are still needed to address all the existing and emerging challenges associated with the supply of and demand for SAF in aviation decarbonization.",
+          "score": 0.9999999403953552,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "CRediT authorship contribution statement",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "Sebastian Wandelt: Writing – review & editing, Writing – original draft. Yahua Zhang: Writing – review & editing, Writing – original draft. Xiaoqian Sun: Writing – review & editing, Writing – original draft.",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    },
+    {
+      "heading": "Declaration of competing interest",
+      "tag": "detail",
+      "paragraphs": [
+        {
+          "text": "The authors declare the following financial interests/personal relationships which may be considered as potential competing interests: The authors report financial support was provided by National Natural Science Foundation of China. They authors have no other known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+          "score": 1.0,
+          "keep": true
+        }
+      ],
+      "paragraphs_total": 1,
+      "paragraphs_kept": 1
+    }
+  ],
+  "stats": {
+    "paragraphs_total": 19,
+    "paragraphs_kept": 19,
+    "median_kept_per_section": 1.0
+  }
+}
